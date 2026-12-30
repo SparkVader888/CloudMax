@@ -1,0 +1,239 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+		000000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					000000000000000000000002 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 000000000000000000000003;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base);
+			mainGroup = 000000000000000000000004;
+			productRefGroup = 000000000000000000000005;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (000000000000000000000002,);
+		};
+		000000000000000000000002 /* BetterXCloudiOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000006;
+			buildPhases = (
+				000000000000000000000007,
+				000000000000000000000008,
+				000000000000000000000009,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = BetterXCloudiOS;
+			productName = BetterXCloudiOS;
+			productReference = 000000000000000000000010;
+			productType = "com.apple.product-type.application";
+		};
+		000000000000000000000004 /* Main group */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000011 /* BetterXCloudiOS */,
+				000000000000000000000005 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		000000000000000000000011 /* BetterXCloudiOS group */ = {
+			isa = PBXGroup;
+			path = BetterXCloudiOS;
+			sourceTree = "<group>";
+			children = (
+				000000000000000000000013 /* App.swift */,
+				000000000000000000000014 /* ContentView.swift */,
+				000000000000000000000015 /* ControllerMonitor.swift */,
+				000000000000000000000016 /* XboxCloudWebView.swift */,
+				000000000000000000000017 /* Info.plist */,
+				000000000000000000000018 /* Resources */,
+			);
+		};
+		000000000000000000000018 /* Resources */ = {
+			isa = PBXGroup;
+			path = Resources;
+			sourceTree = "<group>";
+			children = (
+				000000000000000000000019 /* BetterXCloud.js */,
+			);
+		};
+		000000000000000000000005 /* Products */ = {
+			isa = PBXGroup;
+			children = (000000000000000000000010 /* BetterXCloudiOS.app */,);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		000000000000000000000013 /* App.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = App.swift;
+			sourceTree = "<group>";
+		};
+		000000000000000000000014 /* ContentView.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ContentView.swift;
+			sourceTree = "<group>";
+		};
+		000000000000000000000015 /* ControllerMonitor.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ControllerMonitor.swift;
+			sourceTree = "<group>";
+		};
+		000000000000000000000016 /* XboxCloudWebView.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = XboxCloudWebView.swift;
+			sourceTree = "<group>";
+		};
+		000000000000000000000017 /* Info.plist */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.xml;
+			path = Info.plist;
+			sourceTree = "<group>";
+		};
+		000000000000000000000019 /* BetterXCloud.js */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.javascript;
+			path = BetterXCloud.js;
+			sourceTree = "<group>";
+		};
+		000000000000000000000010 /* BetterXCloudiOS.app */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = BetterXCloudiOS.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		000000000000000000000020 /* App.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000013;
+		};
+		000000000000000000000021 /* ContentView.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000014;
+		};
+		000000000000000000000022 /* ControllerMonitor.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000015;
+		};
+		000000000000000000000023 /* XboxCloudWebView.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000016;
+		};
+		000000000000000000000024 /* BetterXCloud.js in Resources */ = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000019;
+		};
+		000000000000000000000007 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000020,
+				000000000000000000000021,
+				000000000000000000000022,
+				000000000000000000000023,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000008 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000009 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (000000000000000000000024,);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000025 /* Project Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		000000000000000000000026 /* Project Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		000000000000000000000027 /* Target Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BetterXCloudiOS/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.cloudmax.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		000000000000000000000028 /* Target Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BetterXCloudiOS/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.cloudmax.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		000000000000000000000003 /* Project configuration list */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000025,
+				000000000000000000000026,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000006 /* Target configuration list */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000027,
+				000000000000000000000028,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+	};
+	rootObject = 000000000000000000000001;
+}
