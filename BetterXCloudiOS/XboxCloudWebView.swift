@@ -36,7 +36,7 @@ struct XboxCloudWebView: UIViewRepresentable {
         configuration.userContentController = contentController
 
         let view = WKWebView(frame: .zero, configuration: configuration)
-        view.isOpaque = false
+        view.isOpaque = true
         view.backgroundColor = .black
         view.scrollView.backgroundColor = .black
         view.allowsBackForwardNavigationGestures = true

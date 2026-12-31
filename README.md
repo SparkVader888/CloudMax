@@ -11,6 +11,10 @@ iPhone USB-C port before or during play. iOS and WebKit determine whether a
 specific controller is available to the game; CloudMax cannot guarantee
 compatibility for every controller, adapter, cable, or OS version.
 
+The controller monitor only observes GameController connect/disconnect
+notifications for the status label. It does not poll or intercept controller
+input; game input remains on the native iOS/WebKit and Better xCloud path.
+
 CloudMax is independent and is not affiliated with or endorsed by Microsoft,
 Xbox, or the Better xCloud project. Xbox and related marks belong to their
 respective owners. Use at your own risk.
@@ -32,9 +36,9 @@ Xcode/iOS SDK you use to sign the app.
 
 ## CI
 
-GitHub Actions builds the iOS Simulator target and, on pushes, produces an
-unsigned iPhone IPA as a downloadable workflow artifact. The unsigned IPA must
-be signed with your own Apple account before installation. The current
+GitHub Actions builds the iOS Simulator target and, on pushes, produces
+`CloudMax1-unsigned.ipa` as a downloadable workflow artifact. The unsigned IPA
+must be signed with your own Apple account before installation. The current
 pre-release is also available under GitHub Releases.
 
 ## Better xCloud userscript
