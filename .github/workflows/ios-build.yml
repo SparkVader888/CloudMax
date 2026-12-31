@@ -10,6 +10,8 @@ jobs:
     runs-on: macos-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Fetch pinned Better xCloud release
+        run: ./scripts/fetch-better-xcloud.sh
       - name: Build for iOS Simulator
         run: >-
           xcodebuild
@@ -24,6 +26,8 @@ jobs:
     runs-on: macos-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Fetch pinned Better xCloud release
+        run: ./scripts/fetch-better-xcloud.sh
       - name: Build for iPhone
         run: >-
           xcodebuild

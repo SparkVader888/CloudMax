@@ -17,12 +17,14 @@ respective owners. Use at your own risk.
 
 ## Build and install
 
-Building requires macOS and Xcode 16 or newer. Open `BetterXCloudiOS.xcodeproj`,
-select the `BetterXCloudiOS` scheme and your iPhone, set your Apple Developer
-Team under Signing & Capabilities, and replace the example bundle identifier
-with one unique to your account. Then build and run. To install by IPA, archive
-and export in Xcode using your own signing identity and provisioning profile.
-Do not add signing certificates or Apple credentials to this repository.
+Building requires macOS and Xcode 16 or newer. First run
+`./scripts/fetch-better-xcloud.sh` to download and verify the pinned official
+userscript release. Then open `BetterXCloudiOS.xcodeproj`, select the
+`BetterXCloudiOS` scheme and your iPhone, set your Apple Developer Team under
+Signing & Capabilities, and replace the example bundle identifier with one
+unique to your account. Then build and run. To install by IPA, archive and
+export in Xcode using your own signing identity and provisioning profile. Do
+not add signing certificates or Apple credentials to this repository.
 
 The deployment target is iOS 16. The project has not been built or tested
 against iOS 27 in this environment; validate it on the target iPhone using the
@@ -30,14 +32,17 @@ Xcode/iOS SDK you use to sign the app.
 
 ## CI
 
-GitHub Actions runs an unsigned iOS Simulator build on pushes and pull
-requests. It checks compilation only; it does not produce a signed,
-installable IPA.
+GitHub Actions builds the iOS Simulator target and, on pushes, produces an
+unsigned iPhone IPA as a downloadable workflow artifact. The unsigned IPA must
+be signed with your own Apple account before installation. The current
+pre-release is also available under GitHub Releases.
 
 ## Better xCloud userscript
 
-The bundled `BetterXCloudiOS/Resources/BetterXCloud.js` is the official
-`better-xcloud.user.js` release asset from `redphx/better-xcloud`, pinned to
-version `v6.7.13`. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for
-licensing and checksum details. Only update it from the official Better xCloud
-repository and update the notice at the same time.
+The build downloads the unmodified official `better-xcloud.user.js` release
+asset from `redphx/better-xcloud`, pinned to version `v6.7.13`, and verifies
+its SHA-256 before packaging. The script is not checked into this repository.
+The app bundle includes the relevant third-party license notice. See
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for the source, license, and
+checksum. Do not modify or redistribute the userscript as a standalone file;
+obtain it from the official Better xCloud release.

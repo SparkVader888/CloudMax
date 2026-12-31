@@ -6,3 +6,4 @@ build/
 *.ipa
 *.xcarchive/
 .swiftpm/
+BetterXCloudiOS/Resources/BetterXCloud.js
