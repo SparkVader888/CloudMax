@@ -5,15 +5,14 @@ contains a Better xCloud client for Xbox Cloud Gaming, built as a SwiftUI app
 with a `WKWebView` and the official Better xCloud userscript.
 
 The app is configured for modern iPhones, including iPhone 16 Plus. It supports
-portrait and landscape layouts, detects controllers recognized by iOS, and
-loads `https://www.xbox.com/play`. Connect a supported wired controller to the
-iPhone USB-C port before or during play. iOS and WebKit determine whether a
-specific controller is available to the game; CloudMax cannot guarantee
-compatibility for every controller, adapter, cable, or OS version.
+portrait and landscape layouts and loads `https://www.xbox.com/play`. Connect
+a supported wired controller to the iPhone USB-C port before or during play.
+iOS and WebKit handle gamepad input directly; CloudMax does not poll or
+intercept controller input. Compatibility depends on the controller, adapter,
+cable, and OS version.
 
-The controller monitor only observes GameController connect/disconnect
-notifications for the status label. It does not poll or intercept controller
-input; game input remains on the native iOS/WebKit and Better xCloud path.
+The stream view has no CloudMax control overlay; navigation and game controls
+are provided by the Xbox page and the controller.
 
 CloudMax is independent and is not affiliated with or endorsed by Microsoft,
 Xbox, or the Better xCloud project. Xbox and related marks belong to their
