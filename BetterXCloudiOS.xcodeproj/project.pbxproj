@@ -57,7 +57,6 @@
 			children = (
 				000000000000000000000013 /* App.swift */,
 				000000000000000000000014 /* ContentView.swift */,
-				000000000000000000000015 /* ControllerMonitor.swift */,
 				000000000000000000000016 /* XboxCloudWebView.swift */,
 				000000000000000000000017 /* Info.plist */,
 				000000000000000000000018 /* Resources */,
@@ -87,12 +86,6 @@
 			isa = PBXFileReference;
 			lastKnownFileType = sourcecode.swift;
 			path = ContentView.swift;
-			sourceTree = "<group>";
-		};
-		000000000000000000000015 /* ControllerMonitor.swift */ = {
-			isa = PBXFileReference;
-			lastKnownFileType = sourcecode.swift;
-			path = ControllerMonitor.swift;
 			sourceTree = "<group>";
 		};
 		000000000000000000000016 /* XboxCloudWebView.swift */ = {
@@ -134,10 +127,6 @@
 			isa = PBXBuildFile;
 			fileRef = 000000000000000000000014;
 		};
-		000000000000000000000022 /* ControllerMonitor.swift in Sources */ = {
-			isa = PBXBuildFile;
-			fileRef = 000000000000000000000015;
-		};
 		000000000000000000000023 /* XboxCloudWebView.swift in Sources */ = {
 			isa = PBXBuildFile;
 			fileRef = 000000000000000000000016;
@@ -156,7 +145,6 @@
 			files = (
 				000000000000000000000020,
 				000000000000000000000021,
-				000000000000000000000022,
 				000000000000000000000023,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
