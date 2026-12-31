@@ -9,6 +9,7 @@ destination="${repo_root}/BetterXCloudiOS/Resources/BetterXCloud.js"
 temporary_file="$(mktemp)"
 trap 'rm -f "$temporary_file"' EXIT
 
+mkdir -p "$(dirname "$destination")"
 curl --fail --location --silent --show-error --retry 3 "$url" --output "$temporary_file"
 printf '%s  %s\n' "$expected_sha256" "$temporary_file" | shasum -a 256 -c -
 install -m 0644 "$temporary_file" "$destination"
