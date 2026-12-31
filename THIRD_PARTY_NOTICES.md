@@ -2,10 +2,11 @@
 
 ## Better xCloud userscript
 
-`BetterXCloudiOS/Resources/BetterXCloud.js` is the unmodified
-`better-xcloud.user.js` asset from
-[`redphx/better-xcloud`](https://github.com/redphx/better-xcloud), release
-`v6.7.13`.
+The CloudMax app bundles the unmodified `better-xcloud.user.js` asset from the
+official [`redphx/better-xcloud`](https://github.com/redphx/better-xcloud)
+release `v6.7.13`. The build downloads it directly from the official release
+and verifies the checksum below. The script is not stored in this repository.
+This third-party notice is also included in the built app bundle.
 
 SHA-256:
 
