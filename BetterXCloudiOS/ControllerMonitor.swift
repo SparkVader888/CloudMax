@@ -13,7 +13,7 @@ final class ControllerMonitor: ObservableObject {
 
         observers.append(
             NotificationCenter.default.addObserver(
-                forName: GCController.didConnectNotification,
+                forName: .GCControllerDidConnect,
                 object: nil,
                 queue: .main
             ) { [weak self] _ in
@@ -25,7 +25,7 @@ final class ControllerMonitor: ObservableObject {
 
         observers.append(
             NotificationCenter.default.addObserver(
-                forName: GCController.didDisconnectNotification,
+                forName: .GCControllerDidDisconnect,
                 object: nil,
                 queue: .main
             ) { [weak self] _ in
